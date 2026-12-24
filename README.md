@@ -51,7 +51,7 @@ Cada página é um `index.html` dentro da sua pasta, o que gera URLs limpas (`/s
 | `/` | Home | Resumo da empresa, serviços, como trabalhamos, empresas parceiras, destaques do blog e FAQ |
 | `/servicos/` | Serviços | Todos os serviços explicados com exemplo prático de cada um e empresas parceiras |
 | `/sobre/` | Sobre | Quem somos, método de trabalho, endereço e parceiros |
-| `/blog/` | Blog | Índice de artigos de TI e cibersegurança, por categoria |
+| `/blog/` | Blog | Blog com 22 artigos e filtros por categoria |
 | `/blog/<artigo>/` | Artigo | Texto próprio, com fonte externa linkada |
 | `/contato/` | Contato | Canais diretos e formulário de contato |
 
@@ -67,7 +67,7 @@ Cada página é um `index.html` dentro da sua pasta, o que gera URLs limpas (`/s
 
 ![Página do blog](docs/img/blog.png)
 
-O blog publica conteúdo próprio sobre **tecnologia, cibersegurança, desenvolvimento, infraestrutura e ataques hackers**, sempre com a fonte da notícia linkada. As categorias atuais são essas cinco, e cada artigo tem página própria com URL limpa — o que ajuda o Google a indexar cada tema separadamente e atrai busca orgânica de quem procura pelo assunto.
+O **Blog** reúne **22 artigos**: conteúdo próprio da Finder (rede lenta, ERP, LGPD, suporte preventivo, nuvem, automação, auditoria de TI, Wi-Fi empresarial, home office seguro, inventário, backup, phishing, senhas/MFA) e notícias atuais resumidas com fonte linkada (ransomware, ataques no Brasil, FinOps, rate limiting, IA, falhas críticas, Laravel Rust, data centers). Categorias com filtro na página: tecnologia, cibersegurança, desenvolvimento, infraestrutura, sistemas e ataques hackers. Cada artigo tem página própria com URL limpa, o que ajuda o Google a indexar cada tema separadamente.
 
 ### Contato
 
@@ -91,6 +91,7 @@ SEO completo em todas as páginas e artigos:
 - `title` e `description` únicos por página, com palavras-chave do serviço e da região.
 - URL canônica apontando para `findertecnologia.com.br`.
 - Open Graph e Twitter Card completos (título, descrição, imagem e URL) para compartilhamento.
+- Tags para buscadores e navegadores: `googlebot`, `bingbot`, `hreflang` pt-BR, geo, author, rating, revisit-after, `theme-color`, `msapplication-TileColor`, tags Apple/mobile, favicon SVG/PNG, apple-touch-icon, mask-icon, `site.webmanifest` e `browserconfig.xml`.
 - Dados estruturados **JSON-LD**: `Organization`, `WebSite`, `WebPage`, `BreadcrumbList`, `Service` na página de serviços e `BlogPosting` em cada artigo.
 - `sitemap.xml` com todas as URLs e `robots.txt` apontando para o sitemap.
 - Headings semânticos (um `h1` por página), textos alternativos nas imagens e URLs limpas.
